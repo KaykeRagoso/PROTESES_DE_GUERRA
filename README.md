@@ -1,72 +1,85 @@
 # PROTESES_DE_GUERRA
 
-PROTESES_DE_GUERRA é um jogo 2D desenvolvido utilizando GameMaker e a linguagem GML (GameMaker Language).  
-O projeto foi criado com foco em aprendizado e experimentação no desenvolvimento de jogos, explorando mecânicas de movimentação, combate e gerenciamento de vida do personagem.
+🎮 **Jogue grátis no itch.io:** https://kayke-ragoso.itch.io/proteses-de-guerra
+
+![Capa do jogo](images/capa_proteses_de_guerra_630x500.png)
+
+PROTESES_DE_GUERRA é um jogo 2D de ação desenvolvido em **GameMaker** com a linguagem **GML** (GameMaker Language), criado para a **NoneJam 12**.
+
+O projeto tem foco em aprendizado e experimentação em desenvolvimento de jogos, explorando movimentação, combate e gerenciamento de vida do personagem.
 
 ---
 
-## 🎮 Sobre o Jogo
+## 🎮 Sobre o jogo
 
-O jogo apresenta um sistema de gameplay baseado em ação 2D, onde o jogador controla um personagem capaz de se movimentar pelo cenário, enfrentar inimigos e sobreviver utilizando habilidades e ataques.
+O jogador controla um personagem que se move pelo cenário, enfrenta inimigos e precisa sobreviver. O jogo tem sistema de combate, barra de vida, diálogos e tela de morte.
 
-Durante o desenvolvimento foram aplicados conceitos importantes de desenvolvimento de jogos, como:
+## 🕹 Controles
 
-- movimentação de personagem
-- sistema de gravidade e pulo
-- sistema de combate
-- gerenciamento de vida
-- lógica de gameplay utilizando eventos
-- organização de objetos e recursos
+| Ação | Tecla |
+|------|-------|
+| Mover | Setas ou **A / D** |
+| Pular | [tecla de pulo] |
+| Atacar | [tecla de ataque] |
 
----
+## ⚙️ Mecânicas implementadas
 
-## 🛠 Tecnologias Utilizadas
+**Movimento**
+- Movimentação horizontal
+- Gravidade
+- Pulo do personagem
+
+**Combate**
+- Ataques do jogador
+- Detecção de colisão
+- Aplicação de dano
+
+**Vida**
+- Vida máxima do jogador
+- Redução de vida ao receber dano
+- Interface com barra de vida
+- Tela de morte
+
+**Outros**
+- Sistema de diálogos
+
+## 🛠 Tecnologias
 
 - GameMaker
 - GML (GameMaker Language)
-- Git
-- GitHub
+- Git e GitHub
 
----
+## ▶️ Como jogar
 
-## ⚙️ Mecânicas Implementadas
+**Opção 1 (recomendada):** baixe o jogo pronto no [itch.io](https://kayke-ragoso.itch.io/proteses-de-guerra), extraia o `.zip` e execute o `.exe`.
 
-O projeto atualmente conta com sistemas como:
+**Opção 2 (rodar o projeto):**
+1. Instale o [GameMaker](https://gamemaker.io).
+2. Clone este repositório.
+3. Abra o arquivo `NoneJam12.yyp` no GameMaker.
+4. Clique em **Run**.
 
-### 🕹 Sistema de Movimento
-- movimentação horizontal
-- gravidade
-- pulo do personagem
+## 📂 Estrutura do projeto
 
-### ⚔ Sistema de Combate
-- ataques do jogador
-- detecção de colisão
-- aplicação de dano
-
-### ❤️ Sistema de Vida
-- vida máxima do jogador
-- redução de vida ao receber dano
-- interface de barra de vida
-
----
-
-## 📂 Estrutura do Projeto
-
+```
 PROTESES_DE_GUERRA
+├── sprites/     sprites e animações
+├── objects/     lógica do jogo (player, inimigos, HUD)
+├── rooms/       cenários e fases
+├── scripts/     funções auxiliares em GML
+├── sounds/      efeitos sonoros e músicas
+├── fonts/       fontes
+├── tilesets/    tilesets dos cenários
+├── notes/       anotações e diálogos
+└── NoneJam12.yyp   arquivo principal do projeto
+```
 
-sprites/  
-Contém os sprites utilizados no jogo, incluindo animações de personagem e efeitos.
+## 👥 Créditos
 
-objects/  
-Objetos do jogo responsáveis pela lógica, como player, inimigos e HUD.
+- **Kayke Ragoso** ([@KaykeRagoso](https://github.com/KaykeRagoso)): programação e game design
+- **parkerdeveloper** ([@parkerdeveloper](https://github.com/parkerdeveloper)): UI
+- [créditos de arte, música e efeitos sonoros, se usou assets de outras pessoas]
 
-rooms/  
-Cenários e fases do jogo.
+## 📄 Licença
 
-scripts/  
-Funções e sistemas auxiliares implementados em GML.
-
-PROTESES_DE_GUERRA.yyp  
-Arquivo principal do projeto GameMaker.
-
----
+Projeto feito para fins de aprendizado e portfólio.
