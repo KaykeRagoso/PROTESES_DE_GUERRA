@@ -2,7 +2,7 @@
 
 🎮 **Jogue grátis no itch.io:** https://kayke-ragoso.itch.io/proteses-de-guerra
 
-![Capa do jogo](images/capa_proteses_de_guerra_630x500.png)
+![Capa do jogo](capa_proteses_de_guerra_630x500.png)
 
 PROTESES_DE_GUERRA é um jogo 2D de ação desenvolvido em **GameMaker** com a linguagem **GML** (GameMaker Language), criado para a **NoneJam 12**.
 
